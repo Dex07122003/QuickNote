@@ -15,10 +15,8 @@ public class MailService
         {
             var message = new MimeMessage();
 
-            message.From.Add(
-                new MailboxAddress(
-                    "QuickNote",
-                    "EMAIL_GUI@gmail.com"));
+            // Code chuẩn sau khi sửa:
+            message.From.Add(new MailboxAddress("QuickNote", "votientrien26@gmail.com"));
 
             message.To.Add(
                 MailboxAddress.Parse(to));
@@ -38,8 +36,8 @@ public class MailService
                 SecureSocketOptions.StartTls);
 
             await smtp.AuthenticateAsync(
-                "EMAIL_GUI@gmail.com",
-                "APP_PASSWORD");
+                "votientrien26@gmail.com",
+                "xrfa wenr hfjo qwye");
 
             await smtp.SendAsync(message);
 

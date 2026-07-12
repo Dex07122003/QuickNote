@@ -171,7 +171,7 @@ public class NoteData
         string sql = @"
         SELECT
             category,
-            COUNT(*) AS total
+            COUNT(*) total
         FROM notes
         WHERE is_deleted = 0
         GROUP BY category
@@ -192,4 +192,6 @@ public class NoteData
 
         return list;
     }
+
+
 }

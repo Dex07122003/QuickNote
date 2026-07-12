@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuickNote")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+6d396356e37933b5772869b6cec5eb163d87fcd7")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuickNote")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuickNote")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

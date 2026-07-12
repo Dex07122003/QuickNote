@@ -22,7 +22,35 @@ public partial class HomePage : ContentPage
 
     private void LoadData()
     {
-        noteList.ItemsSource = controller.GetAll();
+        var currentNotes = controller.GetAll();
+
+        if (currentNotes == null || !currentNotes.Any())
+        {
+            var fakeNotes = QuickNote.Services.DataGenerator.GenerateRandomNotes(15);
+
+            foreach (var note in fakeNotes)
+            {
+                controller.Insert(new NoteInfo
+                {
+                    Title = note.Title,
+                    Category = note.Category,
+                    Content = note.Content,
+                    Reminder = note.ReminderTime,
+                    CreatedAt = DateTime.Now,
+                    UpdatedAt = DateTime.Now,
+                    IsDeleted = false
+                });
+            }
+
+            currentNotes = controller.GetAll();
+        }
+
+        // Danh sách ghi chú
+        noteList.ItemsSource = currentNotes;
+
+        // ===== THÊM DÒNG NÀY =====
+        categoryList.ItemsSource = controller.GetCategories();
+
         selectedNote = null;
     }
 
@@ -93,10 +121,14 @@ public partial class HomePage : ContentPage
     {
         if (selectedNote == null)
         {
-            await DisplayAlert("Thông báo", "Hãy chọn một ghi chú.", "OK");
+            await DisplayAlert(
+                "Thông báo",
+                "Hãy chọn một ghi chú.",
+                "OK");
             return;
         }
 
-        await Navigation.PushAsync(new SharePage());
+        await Navigation.PushAsync(
+            new SharePage(selectedNote.Id));
     }
 }

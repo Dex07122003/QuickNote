@@ -265,7 +265,6 @@ C:\Users\votie\source\repos\QuickNote\QuickNote\bin\Debug\net10.0-ios\iossimulat
 C:\Users\votie\source\repos\QuickNote\QuickNote\bin\Debug\net10.0-ios\iossimulator-x64\libxamarin-dotnet-nativeaot.a
 C:\Users\votie\source\repos\QuickNote\QuickNote\bin\Debug\net10.0-ios\iossimulator-x64\libxamarin-dotnet.a
 C:\Users\votie\source\repos\QuickNote\QuickNote\bin\Debug\net10.0-ios\iossimulator-x64\libxamarin-dotnet.dylib
-C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\build-signature\signature
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.csproj.AssemblyReference.cache
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\partialappmanifest\_PartialAppManifests.items
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\unpack\Microsoft.Maui.Essentials\BundleResource\xml\microsoft_maui_essentials_fileprovider_file_paths.xml
@@ -315,6 +314,7 @@ C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulat
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.AssemblyInfoInputs.cache
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.AssemblyInfo.cs
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.csproj.CoreCompileInputs.cache
+C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.sourcelink.json
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\XamlC.stamp
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.csproj.Up2Date
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-ios\iossimulator-x64\QuickNote.dll

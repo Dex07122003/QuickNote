@@ -1,40 +1,76 @@
 <?xml version="1.0" encoding="utf-8" ?>
+
 <ContentPage
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     x:Class="QuickNote.Pages.SharePage"
     Title="Chia sẻ ghi chú">
 
-    <VerticalStackLayout
-        Padding="20"
-        Spacing="15">
+    <ScrollView>
 
-        <Label
-            Text="Chia sẻ ghi chú"
-            FontSize="24"
-            FontAttributes="Bold"/>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="15">
 
-        <Entry
-            x:Name="txtEmail"
-            Placeholder="Nhập email người nhận"
-            Keyboard="Email"
-            TextColor="Black"/>
+            <Label
+                Text="📤 Chia sẻ ghi chú"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"/>
 
-        <Entry
-            x:Name="txtTitle"
-            Placeholder="Tiêu đề ghi chú"
-            TextColor="Black"/>
+            <Label
+                Text="Email người nhận"/>
 
-        <Editor
-            x:Name="txtContent"
-            HeightRequest="200"
-            Placeholder="Nội dung ghi chú"
-            TextColor="Black"/>
+            <Entry
+                x:Name="txtEmail"
+                Placeholder="example@gmail.com"
+                Keyboard="Email"
+                TextColor="Black"
+                BackgroundColor="White"/>
 
-        <Button
-            Text="Gửi Mail"
-            Clicked="Send_Clicked"/>
+            <Frame
+                BorderColor="LightGray"
+                Padding="10">
 
-    </VerticalStackLayout>
+                <VerticalStackLayout>
+
+                    <Label
+                        Text="Thông tin ghi chú"
+                        FontAttributes="Bold"
+                        FontSize="18"/>
+
+                    <Label
+                        x:Name="lblTitle"
+                        FontAttributes="Bold"
+                        FontSize="20"/>
+
+                    <Label
+                        x:Name="lblCategory"/>
+
+                    <Label
+                        x:Name="lblReminder"/>
+
+                    <Editor
+                        x:Name="txtContent"
+                        IsReadOnly="True"
+                        HeightRequest="220"
+                        TextColor="Black"
+                        BackgroundColor="#F5F5F5"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Button
+                Text="📧 Gửi ghi chú"
+                BackgroundColor="#2563EB"
+                TextColor="White"
+                FontAttributes="Bold"
+                HeightRequest="45"
+                Clicked="Send_Clicked"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
 
 </ContentPage>

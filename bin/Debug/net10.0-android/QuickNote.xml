@@ -4,6 +4,12 @@
         <name>QuickNote</name>
     </assembly>
     <members>
+        <member name="M:QuickNote.Services.DataGenerator.GenerateRandomNotes(System.Int32)">
+            <summary>
+            Hàm sinh danh sách ghi chú ngẫu nhiên
+            </summary>
+            <param name="count">Số lượng ghi chú muốn sinh ra</param>
+        </member>
         <member name="T:QuickNote.Resource">
             <summary>
             Android Resource Designer class.

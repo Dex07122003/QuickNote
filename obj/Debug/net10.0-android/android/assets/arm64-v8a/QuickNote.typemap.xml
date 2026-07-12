@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="QuickNote" mvid="2f783010ed734e97afea4c44dc676aab">
+<api type="debug" assembly-name="QuickNote" mvid="e5d34d12c46b4a0cb08ceb91f24dc1e6">
   <java-to-managed>
     <entry java-name="crc64f35667ebcec415e2/MainActivity" managed-name="QuickNote.MainActivity, QuickNote" managed-type-token-id="33554440" />
     <entry java-name="crc64f35667ebcec415e2/MainApplication" managed-name="QuickNote.MainApplication, QuickNote" managed-type-token-id="33554441" />

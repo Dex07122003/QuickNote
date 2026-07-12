@@ -15,23 +15,23 @@
             <Entry
                 x:Name="txtTitle"
                 Placeholder="Tiêu đề"
-                PlaceholderColor="Gray"
+                BackgroundColor="White"
                 TextColor="Black"
-                BackgroundColor="White" />
+                PlaceholderColor="Gray"/>   
 
             <Entry
                 x:Name="txtCategory"
                 Placeholder="Danh mục"
-                PlaceholderColor="Gray"
+                BackgroundColor="White"
                 TextColor="Black"
-                BackgroundColor="White" />
+                PlaceholderColor="Gray"/>
 
             <Editor
                 x:Name="txtContent"
                 HeightRequest="180"
-                Placeholder="Nội dung ghi chú"
+                BackgroundColor="White"
                 TextColor="Black"
-                BackgroundColor="White" />
+                Placeholder="Nội dung ghi chú"/>
 
             <DatePicker
                 x:Name="dateReminder" />

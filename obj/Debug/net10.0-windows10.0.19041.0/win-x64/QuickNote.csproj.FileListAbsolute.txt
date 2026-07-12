@@ -499,6 +499,7 @@ C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\QuickNote.AssemblyInfoInputs.cache
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\QuickNote.AssemblyInfo.cs
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\QuickNote.csproj.CoreCompileInputs.cache
+C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\QuickNote.sourcelink.json
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlC.stamp
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\QuickNote.csproj.Up2Date
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-windows10.0.19041.0\win-x64\QuickNote.dll

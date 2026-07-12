@@ -303,6 +303,7 @@ C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\ma
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\QuickNote.AssemblyInfoInputs.cache
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\QuickNote.AssemblyInfo.cs
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\QuickNote.csproj.CoreCompileInputs.cache
+C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\QuickNote.sourcelink.json
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\XamlC.stamp
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\QuickNote.csproj.Up2Date
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-maccatalyst\maccatalyst-x64\QuickNote.dll

@@ -55,7 +55,6 @@ public partial class EditNotePage : ContentPage
 
             if (timeReminder.Time != null)
                 time = (TimeSpan)timeReminder.Time;
-
             reminder = date.Add(time);
         }
         catch

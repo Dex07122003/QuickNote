@@ -125,6 +125,7 @@ C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickN
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickNote.AssemblyInfoInputs.cache
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickNote.AssemblyInfo.cs
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickNote.csproj.CoreCompileInputs.cache
+C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickNote.sourcelink.json
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\XamlC.stamp
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickNote.dll
 C:\Users\votie\source\repos\QuickNote\QuickNote\obj\Debug\net10.0-android\QuickNote.pdb
