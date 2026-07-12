@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="QuickNote.Pages.HomePage"
+    Title="QuickNote">
+
+    <Grid ColumnDefinitions="220,*">
+
+        <!-- MENU TRÁI -->
+
+        <VerticalStackLayout
+            BackgroundColor="#F3F4F6"
+            Padding="15"
+            Spacing="12">
+
+            <Label
+                Text="📒 QuickNote"
+                FontSize="24"
+                FontAttributes="Bold"/>
+
+            <SearchBar
+                Placeholder="Tìm ghi chú"/>
+
+            <Button
+                Text="+ Thêm ghi chú"
+                BackgroundColor="#2563EB"
+                TextColor="White"
+                FontAttributes="Bold"
+                HeightRequest="45"
+                Clicked="Add_Clicked"/>
+
+            <Button
+                Text="🔄 Làm mới"
+                Clicked="Refresh_Clicked"/>
+
+            <Label
+                Margin="0,20,0,5"
+                FontAttributes="Bold"
+                Text="Danh mục"/>
+
+            <CollectionView
+                x:Name="categoryList">
+
+                <CollectionView.ItemTemplate>
+
+                    <DataTemplate>
+
+                        <Border
+                            Stroke="#D1D5DB"
+                            StrokeThickness="1"
+                            Margin="3"
+                            Padding="8">
+
+                            <Label
+                                Text="{Binding DisplayName}"/>
+
+                        </Border>
+
+                    </DataTemplate>
+
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+
+        <!-- DANH SÁCH GHI CHÚ -->
+
+        <CollectionView
+            Grid.Column="1"
+            x:Name="noteList"
+            SelectionMode="Single"
+            SelectionChanged="noteList_SelectionChanged">
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate>
+
+                    <Border
+                        Margin="10"
+                        Padding="15"
+                        Stroke="#CFCFCF"
+                        StrokeThickness="1">
+
+                        <VerticalStackLayout
+                            Spacing="6">
+
+                            <Label
+                                Text="{Binding Title}"
+                                FontSize="20"
+                                FontAttributes="Bold"/>
+
+                            <Label
+                                Text="{Binding Category}"
+                                TextColor="Gray"/>
+
+                            <Label
+                                Text="{Binding Reminder}"
+                                FontSize="12"/>
+
+                            <Label
+                                Text="{Binding Content}"
+                                MaxLines="3"/>
+
+                            <HorizontalStackLayout
+                                HorizontalOptions="End"
+                                Spacing="10">
+
+                                <Button
+                                    Text="✏️ Sửa"
+                                    Clicked="Edit_Clicked"/>
+
+                                <Button
+                                    Text="🗑️ Xóa"
+                                    BackgroundColor="Red"
+                                    TextColor="White"
+                                    Clicked="Delete_Clicked"/>
+
+                                <Button
+                                    Text="📤 Mail"
+                                    BackgroundColor="#16A34A"
+                                    TextColor="White"
+                                    Clicked="Share_Clicked"/>
+
+                            </HorizontalStackLayout>
+
+                        </VerticalStackLayout>
+
+                    </Border>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

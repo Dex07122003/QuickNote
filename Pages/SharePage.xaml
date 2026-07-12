@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="QuickNote.Pages.SharePage"
+    Title="Chia sẻ ghi chú">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="15">
+
+        <Label
+            Text="Chia sẻ ghi chú"
+            FontSize="24"
+            FontAttributes="Bold"/>
+
+        <Entry
+            x:Name="txtEmail"
+            Placeholder="Nhập email người nhận"
+            Keyboard="Email"
+            TextColor="Black"/>
+
+        <Entry
+            x:Name="txtTitle"
+            Placeholder="Tiêu đề ghi chú"
+            TextColor="Black"/>
+
+        <Editor
+            x:Name="txtContent"
+            HeightRequest="200"
+            Placeholder="Nội dung ghi chú"
+            TextColor="Black"/>
+
+        <Button
+            Text="Gửi Mail"
+            Clicked="Send_Clicked"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

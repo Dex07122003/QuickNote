@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="QuickNote.Pages.AddNotePage"
+    Title="Thêm ghi chú">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Entry
+                x:Name="txtTitle"
+                Placeholder="Tiêu đề"
+                TextColor="Black"
+                PlaceholderColor="Gray"
+                BackgroundColor="White"/>
+
+            <Entry
+                x:Name="txtCategory"
+                Placeholder="Danh mục"
+                TextColor="Black"
+                PlaceholderColor="Gray"
+                BackgroundColor="White"/>       
+
+            <Editor
+                x:Name="txtContent"
+                HeightRequest="180"
+                Placeholder="Nội dung ghi chú"
+                TextColor="Black"/>
+
+            <DatePicker
+                x:Name="dateReminder"
+                TextColor="Black"
+                BackgroundColor="White"/>
+
+            <TimePicker
+                x:Name="timeReminder"
+                TextColor="Black"
+                BackgroundColor="White"/>       
+
+            <Button
+                Text="Lưu ghi chú"
+                Clicked="Save_Clicked"/>
+
+                      
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
